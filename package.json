@@ -1,0 +1,23 @@
+{
+  "name": "lobster-installer-mvp",
+  "version": "0.1.0",
+  "description": "🦞 簡易龍蝦安裝程式 MVP - Windows 一鍵安裝 OpenClaw",
+  "main": "src/backend/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/backend/server.js",
+    "dev": "node --watch src/backend/server.js"
+  },
+  "keywords": [
+    "openclaw",
+    "wsl",
+    "windows",
+    "installer"
+  ],
+  "author": "Tommy & 小雅",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
